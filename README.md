@@ -1,114 +1,165 @@
+<div align="center">
+
 # Parth Ranjan Pandey
 
-**Computer Science Undergraduate | Full-Stack Developer | AI & Backend Engineering**
+**Computer Science Undergraduate · Full-Stack Developer · AI & Backend Engineering**
 
-[Portfolio](https://codex4r.github.io/parth-ranjan-pandey) · [LinkedIn](https://linkedin.com/in/parthranjanpandey) · [Email](mailto\:pandeyparth406@gmail.com)
+<br/>
+
+<a href="https://codex4r.github.io/parth-ranjan-pandey"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/parthranjanpandey"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pandeyparth406@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/>
+<br/>
+
+<sub>Open to internship and entry-level roles in **full-stack development**, **backend engineering**, and **applied AI**.</sub>
+
+</div>
+
+<br/>
 
 ---
 
 ## About
 
-I'm a Computer Science undergraduate at **Pranveer Singh Institute of Technology (PSIT), Kanpur**, interested in building useful software across full-stack development, backend systems, and applied AI.
+I'm a Computer Science undergraduate at **Pranveer Singh Institute of Technology (PSIT), Kanpur**, building useful software across full-stack development, backend systems, and applied AI.
 
-I work with JavaScript, TypeScript, Python, React, Next.js, Node.js, Express, and FastAPI. My projects involve designing REST APIs, implementing authentication, working with databases, integrating LLM APIs, and building workflow-driven applications.
+My work spans REST API design, authentication, databases, LLM integrations, and workflow-driven applications. I like understanding systems end to end, from the interface and API contracts to backend logic, data flow, and deployment.
 
-I enjoy understanding systems end to end: from the user interface and API contracts to backend logic, data flow, and deployment.
+Right now I'm strengthening my foundations in data structures and algorithms, system design, and cloud technologies, while shipping practical projects.
 
-I'm currently strengthening my foundations in data structures and algorithms, system design, and cloud technologies while building practical projects.
+<br/>
 
-## Areas of Focus
+## Focus Areas
 
-- Full-stack development and application architecture.
-- Backend engineering, REST APIs, authentication, and databases.
-- Applied AI, LLM integration, and multi-agent workflows.
-- Data structures, algorithms, and core computer science.
+|  |  |
+| :-- | :-- |
+| **Full-Stack Development** | Application architecture, from UI to deployment |
+| **Backend Engineering** | REST APIs, authentication, databases |
+| **Applied AI** | LLM integration and multi-agent workflows |
+| **Core Computer Science** | Data structures, algorithms, fundamentals |
+
+<br/>
 
 ## Tech Stack
 
-| Area      | Technologies                                                    |
-| --------- | --------------------------------------------------------------- |
-| Languages | JavaScript, TypeScript, Python, Java, PHP                       |
-| Frontend  | React, Next.js, Redux Toolkit, Tailwind CSS                     |
-| Backend   | Node.js, Express.js, FastAPI, REST APIs                         |
-| Databases | MongoDB, SQL                                                    |
-| AI / ML   | Gemini API, OpenAI API, NumPy, Pandas, scikit-learn, XGBoost    |
-| Tools     | Git, GitHub, Postman, VS Code, Firebase                         |
-| Core CS   | DBMS, Operating Systems, Computer Networks, Multi-Agent Systems |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,react,nextjs,redux,tailwind,nodejs,express,fastapi,mongodb,mysql,firebase,git,github,postman,vscode&perline=10" alt="Tech stack" />
+
+</div>
+
+<br/>
+
+| Area | Technologies |
+| :-- | :-- |
+| **Languages** | JavaScript, TypeScript, Python, Java, PHP |
+| **Frontend** | React, Next.js, Redux Toolkit, Tailwind CSS |
+| **Backend** | Node.js, Express.js, FastAPI, REST APIs |
+| **Databases** | MongoDB, SQL |
+| **AI / ML** | Gemini API, OpenAI API, NumPy, Pandas, scikit-learn, XGBoost |
+| **Tools** | Git, GitHub, Postman, VS Code, Firebase |
+| **Core CS** | DBMS, Operating Systems, Computer Networks, Multi-Agent Systems |
+
+<br/>
 
 ## Featured Projects
 
 ### [Multi-Agent Negotiation System](https://github.com/codeX4r/Multi-Agent-Negotiation-Infosys)
-
-**Infosys Springboard Virtual Internship · 2026**
+<sup>Infosys Springboard Virtual Internship · 2026</sup>
 
 An AI-driven negotiation training and simulation platform with configurable candidate, recruiter, and hiring-manager agents.
 
-- Contributed to a FastAPI backend with a rule-based negotiation engine and agent orchestration.
-- Worked on utility calculations and accept, counter-offer, and reject decisions.
-- Worked on scenario construction and frontend/backend integration.
+- Contributed to a FastAPI backend with a rule-based negotiation engine and agent orchestration
+- Worked on utility calculations and accept, counter-offer, and reject decisions
+- Worked on scenario construction and frontend/backend integration
 
-**Tech:** Python · FastAPI · React · Multi-Agent Systems
+`Python` `FastAPI` `React` `Multi-Agent Systems`
 
-### [PrepME – AI Career Preparation Platform](https://github.com/codeX4r/prepME)
+<br/>
 
-An AI-assisted career preparation application that helps users evaluate resumes against job descriptions and identify skill gaps.
+### [PrepME: AI Career Preparation Platform](https://github.com/codeX4r/prepME)
 
-- Built a MERN application integrating Gemini API for resume analysis.
-- Implemented JWT authentication, Google OAuth, email verification, and password-reset workflows.
-- Developed REST APIs, MongoDB models, and responsive interfaces.
-- Built resume scoring, skill-gap analysis, and roadmap-tracking workflows.
+An AI-assisted career preparation app that evaluates resumes against job descriptions and identifies skill gaps.
 
-**Tech:** React · Node.js · Express · MongoDB · Redux Toolkit · Tailwind CSS · JWT · Gemini API
+- Built a MERN application integrating the Gemini API for resume analysis
+- Implemented JWT authentication, Google OAuth, email verification, and password reset
+- Developed REST APIs, MongoDB models, and responsive interfaces
+- Built resume scoring, skill-gap analysis, and roadmap tracking
+
+`React` `Node.js` `Express` `MongoDB` `Redux Toolkit` `Tailwind CSS` `JWT` `Gemini API`
+
+<br/>
 
 ### [Movie Box Office Collection Prediction](https://github.com/codeX4r/IITR_project_2)
 
-- Performed exploratory data analysis, preprocessing, and feature engineering.
-- Trained Decision Tree and XGBoost models.
-- Evaluated performance using MAE, RMSE, and R².
+- Performed exploratory data analysis, preprocessing, and feature engineering
+- Trained Decision Tree and XGBoost models
+- Evaluated performance using MAE, RMSE, and R²
 
-**Tech:** Python · Pandas · NumPy · scikit-learn · XGBoost
+`Python` `Pandas` `NumPy` `scikit-learn` `XGBoost`
+
+<br/>
 
 ### [NetflixGPT](https://github.com/codeX4r/netflixGPTProject)
 
-A movie discovery application with AI-assisted, natural-language recommendations.
+A movie discovery app with AI-assisted, natural-language recommendations.
 
-- Integrated Firebase Authentication and TMDB.
-- Added OpenAI-powered recommendations and natural-language search.
-- Used Redux Toolkit, reusable hooks, and memoization.
+- Integrated Firebase Authentication and the TMDB API
+- Added OpenAI-powered recommendations and natural-language search
+- Used Redux Toolkit, reusable hooks, and memoization
 
-**Tech:** React · Redux Toolkit · Firebase · TMDB API · OpenAI API · Tailwind CSS
+`React` `Redux Toolkit` `Firebase` `TMDB API` `OpenAI API` `Tailwind CSS`
+
+<br/>
 
 ### [Online Voting System](https://github.com/codeX4r/online-voting-system)
 
 A web-based voting application with authentication, ballot validation, and result tracking.
 
-**Tech:** PHP · Web Development
+`PHP` `Web Development`
+
+<br/>
 
 ## Training & Experience
 
-- **Virtual Intern – Multi-Agent Negotiation System**, Infosys Springboard · Nov 2026 – Present
-- **ML & Agentic AI – 4-week Summer Training**, E & ICT Academy, IIT Roorkee · 2026
-- **Full Stack Web Development – 4-week Summer Training**, E & ICT Academy, IIT Kanpur · 2023
-- **Computer Hardware Volunteer**, Prime Vista Computers, Unnao · 2024
+| Role | Organization | Period |
+| :-- | :-- | :-- |
+| **Virtual Intern**, Multi-Agent Negotiation System | Infosys Springboard | Nov 2026 – Present |
+| **ML & Agentic AI**, 4-week Summer Training | E & ICT Academy, IIT Roorkee | 2026 |
+| **Full Stack Web Development**, 4-week Summer Training | E & ICT Academy, IIT Kanpur | 2023 |
+| **Computer Hardware Volunteer** | Prime Vista Computers, Unnao | 2024 |
+
+<br/>
 
 ## Certification
 
 - Oracle Agentic AI Certified Foundations Associate
 
+<br/>
+
 ## Currently Learning
 
-Data Structures & Algorithms in Java · System Design · TypeScript and Next.js architecture · AWS fundamentals · Practical AI engineering
+`Data Structures & Algorithms in Java` `System Design` `TypeScript & Next.js Architecture` `AWS Fundamentals` `Practical AI Engineering`
 
----
+<br/>
 
 ## GitHub Activity
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=codeX4r&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=codeX4r\&show_icons=true\&hide_border=true\&theme=transparent)" height="160" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=codeX4r&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=codeX4r\&layout=compact\&hide_border=true\&theme=transparent)" height="160" alt="Most used languages" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=codeX4r&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=codeX4r\&hide_border=true\&theme=transparent)" height="160" alt="GitHub contribution streak" /> \</p>
+<img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=codeX4r&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e&icon_color=8b949e" />
+<img height="160" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeX4r&layout=compact&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e" />
+
+<img height="140" alt="GitHub streak" src="https://streak-stats.demolab.com?user=codeX4r&hide_border=true&background=00000000&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" />
+
+</div>
+
+<br/>
 
 ---
 
-\<p align="center">
-&#x20; Open to internship and entry-level opportunities in full-stack development, backend engineering, and applied AI.
-\</p>
+<div align="center">
+<sub>Open to internship and entry-level opportunities · <a href="mailto:pandeyparth406@gmail.com">pandeyparth406@gmail.com</a></sub>
+</div>
