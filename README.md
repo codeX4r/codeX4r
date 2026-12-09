@@ -149,8 +149,16 @@ A web-based voting application with authentication, ballot validation, and resul
 
 <div align="center">
 
-<img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=codeX4r&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e&icon_color=8b949e" />
-<img height="160" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeX4r&layout=compact&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img alt="GitHub stats" height="170" src="./profile-summary-card-output/github/3-stats.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img alt="Most used languages" height="170" src="./profile-summary-card-output/github/2-most-commit-language.svg">
+</picture>
+
+<br/>
 
 <img height="140" alt="GitHub streak" src="https://streak-stats.demolab.com?user=codeX4r&hide_border=true&background=00000000&ring=8b949e&fire=8b949e&currStreakNum=8b949e&sideNums=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&stroke=30363d" />
 
